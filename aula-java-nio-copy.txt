@@ -1,0 +1,3 @@
+Hoje aprendemos sobre Java IO de maneira otimizada
+
+-- Esta é uma cópia modificada do arquivo original --
